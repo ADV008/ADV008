@@ -30,7 +30,7 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 ## 📫 Connect With Me
 
-[![Instagram](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINK)
+[![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=lInstagram)](https://linkedin.com/in/YOUR_LINK)
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube)](https://youtube.com/@YOUR_CHANNEL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox)](https://yourwebsite.com)
 
