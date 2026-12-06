@@ -17,22 +17,20 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 ## 🌟 Featured Projects
 
-[3D Project](https://vimeo.com/1088344119?fl=tl&fe=ec)
-
 ### 🚀 Project One
-
+[Cloud Bar 3D](https://vimeo.com/1088344119?fl=tl&fe=ec)
 
 ### 💡 Project Two
-Short description about your amazing project.
+[Hybrid 800 Reel](https://www.instagram.com/reel/DeZgVPVsTZB/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==)
 
 ### 🔥 Project Three
-Short description about your amazing project.
+[Cinematic Reel](https://www.instagram.com/reel/CyOGeV2NRpo/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
 
 ---
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINK)
+[![Instagram](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINK)
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube)](https://youtube.com/@YOUR_CHANNEL)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox)](https://yourwebsite.com)
 
