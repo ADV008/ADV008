@@ -19,9 +19,7 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 ### 🚀 Projects
 [![Cloud Bar 3D](https://img.shields.io/badge/CLOUDBAR-GREEN?style=for-the-badge&logo=CLOUD%20BAR)](https://vimeo.com/1088344119?fl=tl&fe=ec)
-
-### 💡 Project Two
-[Hybrid 800 Reel](https://www.instagram.com/reel/DeZgVPVsTZB/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==)
+[![Hybrid 800 Reel](https://img.shields.io/badge/HYBRID800-GREEN?style=for-the-badge&logo=HYBRID%20800)](https://www.instagram.com/reel/DeZgVPVsTZB/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==)
 
 ### 🔥 Project Three
 [Cinematic Reel](https://www.instagram.com/reel/CyOGeV2NRpo/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
