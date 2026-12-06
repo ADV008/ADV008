@@ -17,7 +17,7 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 ## 🌟 Featured Projects
 
-[![VIDEO](https://vimeo.com/reviews/8f97baad-2a43-425c-b186-aa89453a3422/videos/1088344119)
+[3D Project](https://vimeo.com/1088344119?fl=tl&fe=ec)
 
 ### 🚀 Project One
 
