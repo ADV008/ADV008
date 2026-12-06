@@ -10,14 +10,12 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 **Let's turn ideas into visuals!**
 
-📞 Phone: +973 36595177  
-📷 Instagram: drew.dv
-
 ---
 
 ## 🌟 Featured Projects
 
 ### 🎥 VIDEOS
+[![Nuncier Watch 3D Animation](https://img.shields.io/badge/Nuncier-Green?style=for-the-badge&logo=Nuncier)](https://vimeo.com/1253101519?share=copy&fl=sv&fe=ci)
 [![Cloud Bar 3D](https://img.shields.io/badge/CLOUDBAR-GREEN?style=for-the-badge&logo=CLOUD%20BAR)](https://vimeo.com/1088344119?fl=tl&fe=ec)
 [![Hybrid 800](https://img.shields.io/badge/HYBRID800-GREEN?style=for-the-badge&logo=HYBRID%20800)](https://www.instagram.com/reel/DeZgVPVsTZB/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==)
 [![COMICON 2023](https://img.shields.io/badge/COMICON-GREEN?style=for-the-badge&logo=COMICON%202023)](https://www.instagram.com/reel/CyOGeV2NRpo/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
