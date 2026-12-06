@@ -36,7 +36,7 @@ Always open to new opportunities, creative collaborations, and exciting projects
 
 
 <h3 align="left">Support:</h3>
-<p><a href="buymeacoffee.com/andrew0817u"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ADV008" /></a></p><br><br>
+<p><a href="https://buymeacoffee.com/andrew0817u"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ADV008" /></a></p><br><br>
 
 
 
