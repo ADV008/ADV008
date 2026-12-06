@@ -18,7 +18,7 @@ Always open to new opportunities, creative collaborations, and exciting projects
 ## 🌟 Featured Projects
 
 ### 🚀 Project One
-[Cloud Bar 3D](https://img.shields.io/badge/CLOUDBAR-GREEN?style=for-the-badge&logo=CLOUD%20BAR)](https://vimeo.com/1088344119?fl=tl&fe=ec)
+[![Cloud Bar 3D](https://img.shields.io/badge/CLOUDBAR-GREEN?style=for-the-badge&logo=CLOUD%20BAR)](https://vimeo.com/1088344119?fl=tl&fe=ec)
 
 ### 💡 Project Two
 [Hybrid 800 Reel](https://www.instagram.com/reel/DeZgVPVsTZB/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==)
